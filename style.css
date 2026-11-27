@@ -1,0 +1,51 @@
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #2541B2;
+    color: white;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+}
+
+li {
+    padding: 8px;
+}
+
+.hero img {
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 2.5rem 1.5rem;
+}
+
+.info h1, p {
+    max-width: 10rem;
+    text-align: center;
+}
+
+.video {
+    display: flex;
+    justify-content: center;
+}
+
+video {
+    width: 90%;
+}
+
+.call {
+    width: 100%;
+    min-height: 20rem;
+    display: flex;
+    flex-direction: column;
+}
